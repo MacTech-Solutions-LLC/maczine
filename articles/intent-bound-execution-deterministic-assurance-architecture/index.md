@@ -2,7 +2,7 @@
 title: "Intent-Bound Execution: A Deterministic Assurance Architecture for Consequential AI-Assisted Operations"
 description: "How Intent-Bound Execution ties AI-assisted actions to specific approvals, what the architecture can verify, and how MacTech proposes to test its limits."
 publishedAt: 2026-12-12T20:02:36-05:00
-author: MacTech Solutions
+author: Brian MacDonald
 issue: 84
 kicker: AI & Automation · Execution Assurance
 tags:
