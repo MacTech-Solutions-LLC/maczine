@@ -2,7 +2,7 @@
 title: "Beyond the Human in the Loop: Intent-Bound Execution and the Preservation of Human Agency"
 description: "What does a human approval actually control? MacTech examines judgment, authorization, and execution in AI workflows and the limits of technical safeguards."
 publishedAt: 2026-12-12T20:02:35-05:00
-author: MacTech Solutions
+author: Brian MacDonald
 issue: 83
 kicker: AI & Automation · Human Agency
 tags:
